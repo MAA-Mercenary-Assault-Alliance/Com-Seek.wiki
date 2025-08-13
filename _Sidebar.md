@@ -11,13 +11,13 @@
 - [[API Documentation]]
 - [[Branch Naming Convention]]
 ## Iteration Plans
-- Iteration 1 [Plan](Iteration%201%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/4)
-- Iteration 2 [Plan](Iteration%202%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/5)
-- Iteration 3 [Plan](Iteration%203%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/6)
-- Iteration 4 [Plan](Iteration%204%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/7)
-- Iteration 5 [Plan](Iteration%205%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/8)
-- Iteration 6 [Plan](Iteration%206%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/9)
-- Iteration 7 [Plan](Iteration%207%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/10)
+- Iteration 1 [Plan](Iteration%201%20Plan) and [Task Board]()
+- Iteration 2 [Plan](Iteration%202%20Plan) and [Task Board]()
+- Iteration 3 [Plan](Iteration%203%20Plan) and [Task Board]()
+- Iteration 4 [Plan](Iteration%204%20Plan) and [Task Board]()
+- Iteration 5 [Plan](Iteration%205%20Plan) and [Task Board]()
+- Iteration 6 [Plan](Iteration%206%20Plan) and [Task Board]()
+- Iteration 7 [Plan](Iteration%207%20Plan) and [Task Board]()
 ## Retrospective Meetings
 - [Week-1 Meeting](Week-1%20Meeting)
 - [Week-2 Meeting](Week-2%20Meeting)
