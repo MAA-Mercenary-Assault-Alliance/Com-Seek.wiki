@@ -11,7 +11,7 @@ Development will follow an iterative process.
 
 ## Workflow
 
-Each iteration begins on Monday and ends on Sunday.
+- Each iteration begins on Monday and ends on Sunday.
 
 - At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated.
 - A goal and at least one milestone are defined for the iteration and documented in the Iteration Plan.
@@ -33,33 +33,34 @@ Each iteration begins on Monday and ends on Sunday.
 
 ## Timeline
 
-|   Period    | Major Work and Features |
-|:---------:|-------------------------|
-|     7 - 13 Oct.    | Implement basic user roles: attendee and organizer. |
-|           | Create event creation functionality for organizers, allowing them to add event details. |
-|           | Allow attendees to browse and register for events. |
-|           | Display a list of upcoming events and allow filtering by date and location. |
-|           | Begin writing documentation for code and features. |
-|           | Separate sensitive configuration data from source code using environment variables. |
-|     14 - 20 Oct.    | Apply page styling using CSS and integrate a responsive design for all platforms. |
-|           | Implement user role: attendee. |
-|           | Implement sessions within events, where organizers can create sub-events with voting options. |
-|           | Implement unit tests for event management functionalities. |
-|     21 - 27 Oct.      | Implement authentication and authorization features (login, register, and role-based access control). |
-|           | Continue improving navigation between events and sub-events. |
-|           | Attendees can view and manage their event registrations and feedback submissions. |
-|           | Refine documentation for code and features. |
-|     28 Oct. - 3 Nov.  | Organizers can manage event participants and see reports. |
-|           | Implement advanced filtering options for events based on feedback and data analysis. |
-|           | Continue writing and refining unit tests. |
-|           | Integration of Google Forms and Google Sheets for managing registration and feedback. |
-|     4 - 10 Nov.      | Add data fixtures to initialize users, events, and sessions. |
-|           | Ensure the application is runnable on different operating systems (Windows, Mac, Linux). |
-|           | Finalize documentation and installation instructions. |
-|           | Perform a thorough code review, refactor, and apply security best practices. |
-|     11 - 17 Nov.     | Conduct final testing for all features. |
-|           | Fix bugs and optimize performance. |
-|           | Prepare the application for deployment and handle final deployment tasks. |
+|     Period      | Major Work and Features |
+|:---------------:|-------------------------|
+| 25 Aug - 14 Sep | Implement user registration for Students/Alumni and Companies with identity verification for alumni. |
+|                 | Implement admin approval process for company registration. |
+|                 | Create company profile pages with logos, banners, and details. |
+|                 | Create student/alumni profile pages. |
+|                 | Implement job posting functionality for approved companies. |
+|                 | Set up environment variables for sensitive configuration data. |
+| 15 Sep - 5 Oct  | Apply responsive design and styling for all profile and job listing pages. |
+|                 | Implement job listings dashboard for employers (view & manage their postings). |
+|                 | Implement job browsing for students/alumni with filtering for Computer Engineering-specific jobs. |
+|                 | Add CAPTCHA validation for job posting and application submission forms. |
+| 6 Oct - 26 Oct  | Implement job application submission with file upload support. |
+|                 | Employers receive email notifications when a new application is submitted. |
+|                 | Students/Alumni can view job details and company profiles before applying. |
+|                 | Add role-based authentication and authorization for Admin, Employer, and Student/Alumni. |
+| 27 Oct - 16 Nov | Admin dashboard for managing and approving/rejecting company registrations and job listings. |
+|                 | Improve navigation between job lists, job details, and company profiles. |
+|                 | Begin implementing unit tests for registration, posting, and application features. |
+|                 | Add data fixtures for users, companies, and sample job postings. |
+|                 | Optimize performance and security (e.g., prevent spam submissions, secure file uploads). |
+|                 | Ensure platform runs on Windows, Mac, and Linux. |
+|                 | Finalize project documentation and installation instructions. |
+|                 | Conduct code review and refactor for maintainability. |
+|                 | Perform full testing of all features (manual + automated). |
+|                 | Fix bugs and address feedback from testing. |
+|                 | Prepare for deployment and execute deployment process. |
+
 
 ## Milestones
 
