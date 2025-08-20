@@ -13,8 +13,8 @@
 
 ## Documentation
 - Require every feature to be documented
-- Require bugs to be added to issue on GitHub project
-- Share knowledge and technologies on wiki
+- Require bugs to be added to issues on the GitHub project
+- Share knowledge and technologies on the wiki
 
 ## Workflow
 - Follow a CI/CD development process with a sprint duration of 1 week.
@@ -23,5 +23,6 @@
 ## Communication
 - There is a sprint planning/retrospective meeting on Wednesdays.
 - There are 2 progress update meetings per week on Mondays and Saturdays.
+- Every meeting will be conducted at 3 PM and will be no longer than 45 minutes. 
 - Members should notify the team in advance if they are going to be late, cannot attend a meeting, or cannot meet a deadline.
 - Use agreed tools for communication (GitHub Project, Discord, Google Docs)
