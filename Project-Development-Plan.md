@@ -3,7 +3,7 @@
 
 ## Statement of Work
 
-place holder
+We will produce a dedicated job posting and job-finding web application for KU students and alumni
 
 ## Development Process
 
@@ -29,7 +29,10 @@ Development will follow an iterative process.
 
 ## Technology and Tools
 
-- place holder
+- GitHub wiki for use as an Information hub
+- GitHub Project for backlog, task planning, and iteration task boards.
+- Discord for communicating and conducting retrospectives.
+- GoLand and VS Code IDE for coding.
 
 ## Timeline
 
@@ -66,77 +69,12 @@ Development will follow an iterative process.
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     |  |
+|     1     |  Have interactive mockups |
 |     2     |  |
 |     3     |  |
 |     4     |  |
 
 ---
-
-## Vision Statement
-
-### Product Vision:
-placeholder
-
-### Objectives:
-- placeholder
-
-### Main Features:
-- placeholder
-
-### Constraints:
-- **Time Constraints**: The project must be completed within 2 months, requiring strict adherence to the schedule.
-- **Resource Constraints**: The limited team size necessitates efficient use of personnel and skills.
-- **Knowledge Constraints**: The project is limited by the team’s current knowledge and expertise.
-- **User Feedback Constraints**: 
-
-### Assumptions:
-- **Sufficient Resources**: The team will have access to the necessary technology, tools, and knowledge to develop and maintain the platform efficiently.
-- **Timely Completion of Milestones**: All project milestones, including the prototype, beta release, and final version, will be completed within the scheduled timeframe.
-- **Accurate Event Information**: Event organizers will input accurate and reliable information when creating and managing their events, minimizing the need for verification or correction.
-
-### Milestones:
-| Milestone | Description | Duration |
-|-----------|-------------|----------|
-| Milestone 1 | placeholder | 2 weeks |
-| Milestone 2 | placeholder | 3 weeks |
-| Milestone 3 | placeholder | 2 weeks |
-| Milestone 4 | placeholder | 2 weeks |
-| Milestone 5 | placeholder | 1 week |
-
----
-
-## Additional Elements
-
-### Timeline for Implementing Major Features
-- Detailed timeline provided in the **Timeline** section.
-
-### Planned Finish Date
-- The project is planned to be finished **one week before the final exam**.
-
-### Communication Method
-- Team communication will be conducted via **Discord**.
-
-### Meeting Schedule
-- The team will meet **three times per week**.
-
-### Location of Work Products
-- Work products will be stored in **GitHub**.
-
-### Management of Code and Work Products
-- Code and work products will be managed using **GitHub Flow** and the **GitHub Issue Tracker**.
-
-### Maintaining and Verifying Product Quality
-- Quality will be maintained through:
-  - Code reviews
-  - Automated testing
-  - User testing
-
-### Tools Used
-- Tools include **GitHub, Visual Studio Code,** and **Discord**.
-
-### Technologies and Frameworks Used
-- placeholder
 
 ### Roles and Responsibilities
 - **Developer**: Phasit Ruangmak, Phasin Sae-ngow, Jiramate Kedmake
