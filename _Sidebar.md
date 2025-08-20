@@ -8,6 +8,7 @@
 - [[Domain Model]]
 - [[Mock-Up UI]]
 - [[Style Guide]]
+- [[Team Charter]]
 - [[API Documentation]]
 - [[Branch Naming Convention]]
 ## Iteration Plans
