@@ -41,6 +41,41 @@ Data Fields:
 }
 ```
 
+## Job
+| Type   | Endpoint | Description                              |
+|--------|----------|------------------------------------------|
+| GET    | /job     | Get all job postings                     |
+| GET    | /job/:id | Get the job posting with the given id    |
+| POST   | /job     | Create a job posting                     |
+| PATCH  | /job/:id | Update the job posting with the given id |
+| DELETE | /job/:id | Delete the job posting with the given id |
+
+### POST /job
+Data Fields:
+```go
+{
+  "title":              string[0..256],
+  "location":           string[0..256],
+  "job_type":           string['Software & Application Development', 'Data & AI', 'Cloud & Infrastructure', 'Cybersecurity', 'Product & Design', 'Testing & Quality', 'Hardware & Electronics', 'Management & Leadership', 'IT Support & Operations'],
+  "employment_status":  string['part-time', 'full-time', 'contract', 'internship'],
+  "salary":             uint,
+  "description":        string[0..10240]
+}
+```
+
+### PATCH /job/:id
+Data Fields:
+```go
+{
+  "title":              string[0..256],
+  "location":           string[0..256],
+  "job_type":           string['Software & Application Development', 'Data & AI', 'Cloud & Infrastructure', 'Cybersecurity', 'Product & Design', 'Testing & Quality', 'Hardware & Electronics', 'Management & Leadership', 'IT Support & Operations'],
+  "employment_status":  string['part-time', 'full-time', 'contract', 'internship'],
+  "salary":             uint,
+  "description":        string[0..10240]
+}
+```
+
 ## Authentication
 | Type | Endpoint       | Description         |
 |------|----------------|---------------------|
