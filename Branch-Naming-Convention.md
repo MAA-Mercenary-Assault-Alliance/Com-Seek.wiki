@@ -10,7 +10,7 @@
 |Bugfix Branch|bugfix/|bugfix/fix-navbar|
 |Hotfix Branch|hotfix/|hotfix/broken-ui|
 |Release Branch|release/|release/v.1.0.0|
-|Documentation Branch|docs/|docs/installation guide|
+|Documentation Branch|docs/|docs/installation-guide|
 |Refactoring Branch|refactor/|refactor/iteration-x|
 |Miscellaneous|None|initialize|
 ## References
