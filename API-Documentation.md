@@ -58,7 +58,10 @@ Data Fields:
   "location":           string[0..256],
   "job_type":           string['Software & Application Development', 'Data & AI', 'Cloud & Infrastructure', 'Cybersecurity', 'Product & Design', 'Testing & Quality', 'Hardware & Electronics', 'Management & Leadership', 'IT Support & Operations'],
   "employment_status":  string['part-time', 'full-time', 'contract', 'internship'],
-  "salary":             uint,
+  "min_salary":         uint,
+  "max_salary":         uint,
+  "min_experience":     uint,
+  "max_experience":     uint,
   "description":        string[0..10240]
 }
 ```
@@ -71,7 +74,10 @@ Data Fields:
   "location":           string[0..256],
   "job_type":           string['Software & Application Development', 'Data & AI', 'Cloud & Infrastructure', 'Cybersecurity', 'Product & Design', 'Testing & Quality', 'Hardware & Electronics', 'Management & Leadership', 'IT Support & Operations'],
   "employment_status":  string['part-time', 'full-time', 'contract', 'internship'],
-  "salary":             uint,
+  "min_salary":         uint,
+  "max_salary":         uint,
+  "min_experience":     uint,
+  "max_experience":     uint,
   "description":        string[0..10240]
 }
 ```
@@ -81,3 +87,32 @@ Data Fields:
 |------|----------------|---------------------|
 | POST | /auth/register | Register an account |
 | POST | /auth/login    | Login               |
+
+### POST /auth/register
+Data Fields:
+``` go
+{
+  "email":             string,
+  "password":          string,
+  "user_type":         string['student', 'company'],
+  "student_profile": { // for student account
+    "first_name":      string,
+    "last_name":       string,
+    "is_alum":         bool
+  },
+  "company_profile": { // for company account
+    "name":            string,
+    "location":        string,
+    "contact_email":   string,
+    "contact_number":  string
+}
+```
+
+### POST auth/login
+Data Fields:
+``` go
+{
+  "email":     string,
+  "password":  string,
+}
+```
