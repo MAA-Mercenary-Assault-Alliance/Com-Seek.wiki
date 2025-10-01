@@ -1,5 +1,3 @@
-# Pull Request Template
-
 ## General Guidelines
 
 * Use the provided pull request template in every submission.
