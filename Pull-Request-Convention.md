@@ -1,5 +1,3 @@
-# 📄 Wiki Page
-
 # Pull Request Template
 
 ## General Guidelines
