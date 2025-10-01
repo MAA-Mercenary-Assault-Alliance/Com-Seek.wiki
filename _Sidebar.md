@@ -11,6 +11,7 @@
 - [[Team Charter]]
 - [[API Documentation]]
 - [[Branch Naming Convention]]
+- [[Pull-Request Convention]]
 ## Iteration Plans
 - To be added
 ## Retrospective Meetings
