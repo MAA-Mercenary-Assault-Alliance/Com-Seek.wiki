@@ -116,3 +116,21 @@ Data Fields:
   "password":  string,
 }
 ```
+
+## Admin
+| Type | Endpoint       | Description         |
+|------|----------------|---------------------|
+| PATCH | /admin/review-company/:id | review a company |
+| PATCH | /admin/review-student/:id | review a student |
+| PATCH | /admin/review-job/:id | review a job |
+| GET | /admin/companies | get all pending companies |
+| GET | /admin/students| get all pending students |
+| GET | /admin/jobs| get all pending jobs|
+
+### PATCH /admin/review-*anything*
+Data Fields:
+``` go
+{
+  "approved": bool,
+}
+```
