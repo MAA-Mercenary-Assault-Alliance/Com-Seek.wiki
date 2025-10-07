@@ -49,6 +49,21 @@ Data Fields:
 | PATCH  | /job/:id | Update the job posting with the given id |
 | DELETE | /job/:id | Delete the job posting with the given id |
 
+### GET /job
+Query Parameters:
+```
+id :               string
+location:          string
+job_type:          string
+employment_status: string
+min_salary:        uint
+max_salary:        uint
+min_experience:    uint
+max_experience:    uint
+visibility:        bool
+keyword:           string
+```
+
 ### POST /job
 Data Fields:
 ```go
