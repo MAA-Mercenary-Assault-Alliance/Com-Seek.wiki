@@ -48,6 +48,7 @@ Data Fields:
 | POST   | /job     | Create a job posting                     |
 | PATCH  | /job/:id | Update the job posting with the given id |
 | DELETE | /job/:id | Delete the job posting with the given id |
+| POST   | /job/apply | Create a job application |
 
 ### GET /job
 Query Parameters:
@@ -93,6 +94,14 @@ Data Fields:
   "min_experience":     uint,
   "max_experience":     uint,
   "description":        string[0..10240]
+}
+```
+
+### POST /job/apply
+Data Fields:
+```go
+{
+  "job_id": uint
 }
 ```
 
