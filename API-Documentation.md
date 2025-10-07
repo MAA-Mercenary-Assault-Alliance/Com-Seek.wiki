@@ -45,7 +45,6 @@ Data Fields:
 | Type   | Endpoint | Description                              |
 |--------|----------|------------------------------------------|
 | GET    | /job     | Get all job postings                     |
-| GET    | /job/:id | Get the job posting with the given id    |
 | POST   | /job     | Create a job posting                     |
 | PATCH  | /job/:id | Update the job posting with the given id |
 | DELETE | /job/:id | Delete the job posting with the given id |
