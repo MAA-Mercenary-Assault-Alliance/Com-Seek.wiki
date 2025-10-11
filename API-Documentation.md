@@ -22,11 +22,12 @@ Data Fields:
 ```
 
 ## Company
-| Type  | Endpoint     | Description                              |
-|-------|--------------|------------------------------------------|
-| GET   | /company     | Get the company's profile                |
-| GET   | /company/:id | Get the profile of company with given id |
-| PATCH | /company     | Update the company's profile             |
+| Type  | Endpoint      | Description                              |
+|-------|---------------|------------------------------------------|
+| GET   | /company      | Get the company's profile                |
+| GET   | /company/:id  | Get the profile of company with given id |
+| PATCH | /company      | Update the company's profile             |
+| GET   | /company/jobs | Get all jobs belonging to the company    |
 
 ### PATCH /company
 Data Fields:
@@ -42,18 +43,18 @@ Data Fields:
 ```
 
 ## Job
-| Type   | Endpoint | Description                              |
-|--------|----------|------------------------------------------|
-| GET    | /job     | Get all job postings                     |
-| POST   | /job     | Create a job posting                     |
-| PATCH  | /job/:id | Update the job posting with the given id |
-| DELETE | /job/:id | Delete the job posting with the given id |
-| POST   | /job/apply | Create a job application |
+| Type   | Endpoint   | Description                                                                                                     |
+|--------|------------|-----------------------------------------------------------------------------------------------------------------|
+| GET    | /job       | Get all job postings                                                                                            |
+| GET    | /job/:id   | Get the job posting with the given id, applicants of the job is returned if the user is the job posting's owner |
+| POST   | /job       | Create a job posting                                                                                            |
+| PATCH  | /job/:id   | Update the job posting with the given id                                                                        |
+| DELETE | /job/:id   | Delete the job posting with the given id                                                                        |
+| POST   | /job/apply | Create a job application                                                                                        |
 
 ### GET /job
 Query Parameters:
 ```
-id :               string
 location:          string
 job_type:          string
 employment_status: string
