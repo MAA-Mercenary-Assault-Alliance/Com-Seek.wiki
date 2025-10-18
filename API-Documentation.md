@@ -51,6 +51,7 @@ Data Fields:
 | PATCH  | /job/:id   | Update the job posting with the given id                                                                        |
 | DELETE | /job/:id   | Delete the job posting with the given id                                                                        |
 | POST   | /job/apply | Create a job application                                                                                        |
+| DELETE | /job/application/:id   | Delete the job application with the given id                                      |
 
 ### GET /job
 Query Parameters:
