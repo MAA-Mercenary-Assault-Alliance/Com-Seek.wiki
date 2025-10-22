@@ -5,7 +5,7 @@
 - [[Requirements]]
 - [[Project Development Plan]]
 - [[User Stories]]
-- [[Domain Model]]
+- [[Diagrams]]
 - [[Mock-Up UI]]
 - [[Style Guide]]
 - [[Team Charter]]
