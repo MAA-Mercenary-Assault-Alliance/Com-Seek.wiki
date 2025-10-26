@@ -9,6 +9,7 @@
 |Feature Branch|feature/|feature/dashboard-student|
 |Bugfix Branch|bugfix/|bugfix/fix-navbar|
 |Hotfix Branch|hotfix/|hotfix/broken-ui|
+|Test|test/|test/cypress-init|
 |Release Branch|release/|release/v.1.0.0|
 |Documentation Branch|docs/|docs/installation-guide|
 |Refactoring Branch|refactor/|refactor/iteration-x|
