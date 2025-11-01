@@ -45,7 +45,7 @@ Data Fields:
 ## Job
 | Type   | Endpoint   | Description                                                                                                     |
 |--------|------------|-----------------------------------------------------------------------------------------------------------------|
-| GET    | /job       | Get all job postings                                                                                            |
+| GET    | /job       | Get all visible approved job postings                                                                           |
 | GET    | /job/:id   | Get the job posting with the given id, applicants of the job is returned if the user is the job posting's owner |
 | POST   | /job       | Create a job posting                                                                                            |
 | PATCH  | /job/:id   | Update the job posting with the given id                                                                        |
@@ -63,8 +63,9 @@ min_salary:        uint
 max_salary:        uint
 min_experience:    uint
 max_experience:    uint
-visibility:        bool
 keyword:           string
+limit:             uint
+offset:            uint
 ```
 
 ### POST /job
@@ -80,6 +81,7 @@ Data Fields:
   "min_experience":     uint,
   "max_experience":     uint,
   "description":        string[0..10240]
+  "visibility":         bool
 }
 ```
 
