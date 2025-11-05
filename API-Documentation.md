@@ -1,33 +1,35 @@
 ## Student
-| Type  | Endpoint     | Description                              |
-|-------|--------------|------------------------------------------|
-| GET   | /student     | Get the student's profile                |
-| GET   | /student/:id | Get the profile of student with given id |
-| PATCH | /student     | Update the student's profile             |
+| Type  | Endpoint     | Description                              | Remark |
+|-------|--------------|------------------------------------------|--------|
+| GET   | /student     | Get the student's profile                |   -    |
+| GET   | /student/:id | Get the profile of student with given id |   -    |
+| PATCH | /student     | Update the student's profile             | use form data |
 
 ### PATCH /student
 Data Fields:
 ```go
 {
-  "first_name":  string,
-  "last_name":   string,
-  "description": string[0..4096],
-  "is_alum":     bool,
-  "gitHub":      string[0..256],
-  "linkedin":    string[0..256],
-  "facebook":    string[0..256],
-  "instragram":  string[0..256],
-  "twitter":     string[0..256],
+  "first_name":    string,
+  "last_name":     string,
+  "description":   string[0..4096],
+  "is_alum":       string['0', '1', 'true', 'false']
+  "gitHub":        string[0..256],
+  "linkedin":      string[0..256],
+  "facebook":      string[0..256],
+  "instragram":    string[0..256],
+  "twitter":       string[0..256],
+  "profile_image": file,
+  "cover_image":   file
 }
 ```
 
 ## Company
-| Type  | Endpoint      | Description                              |
-|-------|---------------|------------------------------------------|
-| GET   | /company      | Get the company's profile                |
-| GET   | /company/:id  | Get the profile of company with given id |
-| PATCH | /company      | Update the company's profile             |
-| GET   | /company/jobs | Get all jobs belonging to the company    |
+| Type  | Endpoint      | Description                              | Remark |
+|-------|---------------|------------------------------------------|--------|
+| GET   | /company      | Get the company's profile                | -      |
+| GET   | /company/:id  | Get the profile of company with given id | -      |
+| PATCH | /company      | Update the company's profile             | use form data |
+| GET   | /company/jobs | Get all jobs belonging to the company    | -      |
 
 ### PATCH /company
 Data Fields:
@@ -38,20 +40,22 @@ Data Fields:
   "location":       string[0..256],
   "contact_email":  string[0..100],
   "contact_number": string[0..20],
-  "description":    string[0..4096]
+  "description":    string[0..4096],
+  "profile_image":  file,
+  "cover_image":    file
 }
 ```
 
 ## Job
-| Type   | Endpoint   | Description                                                                                                     |
-|--------|------------|-----------------------------------------------------------------------------------------------------------------|
-| GET    | /job       | Get all visible approved job postings                                                                           |
-| GET    | /job/:id   | Get the job posting with the given id, applicants of the job is returned if the user is the job posting's owner |
-| POST   | /job       | Create a job posting                                                                                            |
-| PATCH  | /job/:id   | Update the job posting with the given id                                                                        |
-| DELETE | /job/:id   | Delete the job posting with the given id                                                                        |
-| POST   | /job/apply | Create a job application                                                                                        |
-| DELETE | /job/application/:id   | Delete the job application with the given id                                      |
+| Type   | Endpoint   | Description                                                                                                     | Remark |
+|--------|------------|-----------------------------------------------------------------------------------------------------------------|--------|
+| GET    | /job       | Get all visible approved job postings                                                                           | -      |
+| GET    | /job/:id   | Get the job posting with the given id, applicants of the job is returned if the user is the job posting's owner | -      |
+| POST   | /job       | Create a job posting                                                                                            | -      |
+| PATCH  | /job/:id   | Update the job posting with the given id                                                                        | -      |
+| DELETE | /job/:id   | Delete the job posting with the given id                                                                        | -      |
+| POST   | /job/apply | Create a job application                                                                                        | use form data |
+| DELETE | /job/application/:id   | Delete the job application with the given id                                      |   |
 
 ### GET /job
 Query Parameters:
@@ -105,33 +109,41 @@ Data Fields:
 Data Fields:
 ```go
 {
-  "job_id": uint
+  "job_id":     uint,
+  "transcript": file
 }
 ```
 
 ## Authentication
-| Type | Endpoint       | Description         |
-|------|----------------|---------------------|
-| POST | /auth/register | Register an account |
-| POST | /auth/login    | Login               |
+| Type | Endpoint       | Description         | Remark |
+|------|----------------|---------------------|--------|
+| POST | /auth/register/student | Register a student account | use form data |
+| POST | /auth/register/company | Register a company account | -      |
+| POST | /auth/login    | Login               | -      |
 
-### POST /auth/register
+### POST /auth/register/student
 Data Fields:
 ``` go
 {
-  "email":             string,
-  "password":          string,
-  "user_type":         string['student', 'company'],
-  "student_profile": { // for student account
-    "first_name":      string,
-    "last_name":       string,
-    "is_alum":         bool
-  },
-  "company_profile": { // for company account
-    "name":            string,
-    "location":        string,
-    "contact_email":   string,
-    "contact_number":  string
+  "email":      string,
+  "password":   string,
+  "first_name": string,
+  "last_name":  string,
+  "is_alum":    string['0', '1', 'false', 'true'],
+  "transcript": file
+}
+```
+
+### POST /auth/register/student
+Data Fields:
+``` go
+{
+  "email":          string,
+  "password":       string,
+  "name":           string,
+  "location":       string,
+  "contact_email":  string,
+  "contact_number": string
 }
 ```
 
@@ -145,14 +157,14 @@ Data Fields:
 ```
 
 ## Admin
-| Type | Endpoint       | Description         |
-|------|----------------|---------------------|
-| PATCH | /admin/review-company/:id | review a company |
-| PATCH | /admin/review-student/:id | review a student |
-| PATCH | /admin/review-job/:id | review a job |
-| GET | /admin/companies | get all pending companies |
-| GET | /admin/students| get all pending students |
-| GET | /admin/jobs| get all pending jobs|
+| Type | Endpoint       | Description         | Remark |
+|------|----------------|---------------------|--------|
+| PATCH | /admin/review-company/:id | review a company | - |
+| PATCH | /admin/review-student/:id | review a student | - |
+| PATCH | /admin/review-job/:id | review a job | - |
+| GET | /admin/companies | get all pending companies | - |
+| GET | /admin/students| get all pending students | - |
+| GET | /admin/jobs| get all pending jobs| - |
 
 ### PATCH /admin/review-*anything*
 Data Fields:
