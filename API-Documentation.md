@@ -114,6 +114,11 @@ Data Fields:
 }
 ```
 
+## File
+| Type | Endpoint       | Description         | Remark |
+|------|----------------|---------------------|--------|
+| GET  | /file/:uuid    | Get the file with given uuid | - |
+
 ## Authentication
 | Type | Endpoint       | Description         | Remark |
 |------|----------------|---------------------|--------|
