@@ -112,7 +112,7 @@ Data Fields:
 ```go
 {
   "job_id":             uint,
-  "transcript":         file,
+  "file":               file,
   "recaptcha_response": string
 }
 ```
