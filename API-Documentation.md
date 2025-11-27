@@ -85,8 +85,9 @@ Data Fields:
   "min_experience":     uint,
   "max_experience":     uint,
   "description":        string[0..10240]
-  "visibility":         bool
+  "recaptcha_response": string
 }
+
 ```
 
 ### PATCH /job/:id
@@ -102,6 +103,7 @@ Data Fields:
   "min_experience":     uint,
   "max_experience":     uint,
   "description":        string[0..10240]
+  "visibility":         bool
 }
 ```
 
@@ -109,8 +111,9 @@ Data Fields:
 Data Fields:
 ```go
 {
-  "job_id":     uint,
-  "transcript": file
+  "job_id":             uint,
+  "transcript":         file,
+  "recaptcha_response": string
 }
 ```
 
@@ -130,12 +133,13 @@ Data Fields:
 Data Fields:
 ``` go
 {
-  "email":      string,
-  "password":   string,
-  "first_name": string,
-  "last_name":  string,
-  "is_alum":    string['0', '1', 'false', 'true'],
-  "transcript": file
+  "email":              string,
+  "password":           string,
+  "first_name":         string,
+  "last_name":          string,
+  "is_alum":            string['0', '1', 'false', 'true'],
+  "transcript":         file,
+  "recaptcha_response": string
 }
 ```
 
@@ -143,12 +147,13 @@ Data Fields:
 Data Fields:
 ``` go
 {
-  "email":          string,
-  "password":       string,
-  "name":           string,
-  "location":       string,
-  "contact_email":  string,
-  "contact_number": string
+  "email":              string,
+  "password":           string,
+  "name":               string,
+  "location":           string,
+  "contact_email":      string,
+  "contact_number":     string,
+  "recaptcha_response": string
 }
 ```
 
