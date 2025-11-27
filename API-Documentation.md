@@ -143,7 +143,7 @@ Data Fields:
 }
 ```
 
-### POST /auth/register/student
+### POST /auth/register/company
 Data Fields:
 ``` go
 {
